@@ -1,0 +1,17 @@
+<html>
+    <head></head>
+    <body>
+        <h1>Hola Vendedores!</h1>
+        <h6>Estamos listos para la fiesta</h6>
+
+        <h6>Vendedores registrados:</h6>
+
+        {% if lista_vendedores %}
+            <ul>
+                {% for vendedor in lista_vendedores %}
+                    <li> {{vendedor.nombre}} </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </body>
+</html>
